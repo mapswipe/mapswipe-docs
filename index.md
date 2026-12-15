@@ -22,6 +22,7 @@ validating map data, MapSwipers help improve map data across the world.
 - **[For Project Managers](docs/for_project_managers.md)** — how to become a project manager, set up new projects, and manage tutorials, organisations, and teams.
 - **[Examples and Scripts](examples/index.md)** — reference scripts and code snippets for interacting with the MapSwipe backend.
 - **[Use Cases](docs/use_cases.md)** — when MapSwipe is a good fit, and the kinds of mapping problems it can help with.
+- **[Changelog](docs/changelog.md)** — all new changes to MapSwipe consolidates in one page.
 
 ## Useful links
 
