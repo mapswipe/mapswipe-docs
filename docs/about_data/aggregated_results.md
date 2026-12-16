@@ -37,7 +37,9 @@ One row per task, with the following columns:
 | tile_y              | integer | Tile Y index (tile-based project types only).                                                                                                                                                   |
 | url                 | string  | URL to the satellite imagery tile shown to users (tile-based project types only).                                                                                                               |
 
-Additionally, project type specific data can be found here. E.g. Validate projects which were created based on OSM data, will have data describing the original OSM object included.
+Additionally, project type specific data can be found here. E.g. Validate projects which were created based on OSM data, will have data describing the original OSM object included (see the [Validate Footprints columns](tasks.md#validate-footprints-columns) of the Tasks export).
+
+For a Validate Footprints project with pre-event imagery, the counts include answers from app versions that showed the Validate fallback image instead of the imagery (see [Results](results.md#validate-footprints-projects-with-pre-event-imagery)).
 
 ## Sample download
 
