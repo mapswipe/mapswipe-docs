@@ -122,7 +122,9 @@ The AOI GeoJSON must be a flat polygon. If your input exceeds the maximum for th
 
 #### Validate Footprints
 
-The maximum AOI size is `2,500` sq km. This applies to all three creation methods: GeoJSON upload, GeoJSON external link, and HOT Tasking Manager ID (TMID).
+The maximum AOI size is `2,500` sq km. This applies to all three creation methods: GeoJSON upload, GeoJSON external link, and HOT Tasking Manager ID (TMID). For a GeoJSON external link, the AOI is the convex hull of the objects. The [object source test](../project_types/validate_footprints.md#object-source-test) checks the size. It must pass before a project with a GeoJSON external link or a TMID can be saved, and is optional for a GeoJSON upload.
+
+For pre-event imagery and the zoom range of each imagery layer, see [Imagery](../project_types/validate_footprints.md#imagery).
 
 The GeoJSON file should contain only simple polygons. Complex multi-polygon geometries (such as [polygons with holes](https://developers.google.com/maps/documentation/javascript/examples/polygon-hole)) are not supported.
 
